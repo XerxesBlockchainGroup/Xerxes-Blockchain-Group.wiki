@@ -50,6 +50,8 @@ Xerxesblockchain.io
 
 - WordPress - add copyright language
 
+- update every educational article 
+
 *** Blockchain Technology Development
 
 - Create mining app instructional articles and/or videos
