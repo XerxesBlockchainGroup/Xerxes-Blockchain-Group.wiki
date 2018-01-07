@@ -1,4 +1,4 @@
-## Welcome to the Xerxes Blockchain Group wiki!
+## Welcome to the Xerxes Blockchain Group WIKI!
 
 The WIKI allows collaborative editing of group content. Add pages to manage your efforts and track information as needed.
 
