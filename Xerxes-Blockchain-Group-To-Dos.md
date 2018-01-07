@@ -15,6 +15,8 @@ https://github.com/XerxesBlockchainGroup/Xerxes-Blockchain-Group
 
 - Determine Xerxes Blockchain Roadmap
 
+- Think about ways to gain exposure
+
 - Develop talks for speaking engagements
 https://www.pandadoc.com/speaking-engagement-proposal-template/
 https://oratium.com/how-to-write-a-conference-speaking-or-session-proposal-that-gets-chosen-every-time/
@@ -29,9 +31,9 @@ https://oratium.com/how-to-write-a-conference-speaking-or-session-proposal-that-
 
 - Wordpress - upgrade to premium Wordpress
 
-- Wordpress - add access to members for blog
+- Wordpress- add last updated to all pages
 
-- Github - Develop github structure
+- WordPress - add copyright language
 
 *** Blockchain Technology Development
 
@@ -72,6 +74,8 @@ https://oratium.com/how-to-write-a-conference-speaking-or-session-proposal-that-
 - Create Tax Documentation for investors
 
 - Create Business Documentation for compliance and liability
+
+- WordPress website and github projects - create copyright language
 
 *** Marketing and Brand Management
 
