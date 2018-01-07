@@ -23,6 +23,11 @@ https://oratium.com/how-to-write-a-conference-speaking-or-session-proposal-that-
 
 *** Website Development
 
+- Add domains
+Xerxesblockchain.com
+Xerxes.blockchain
+Xerxesblockchain.io
+
 - Wordpress - twitter feed widget
 
 - Wordpress - bitcoin eth price widget
