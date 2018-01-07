@@ -54,29 +54,31 @@ Xerxesblockchain.io
 
 ## *** Blockchain Technology Development
 
+- Always do work considering how to create.w/ SOP for clients, articles for websites, lectures
+
 - Create mining app instructional articles and/or videos
 
 - Create wallet app install and how to articles and/or videos
 
 - Create hardware wallet install and how to articles and/or videos 
 
-- Create Coin Roadmap
+- Create Coin Roadmap w/ SOP for clients, art
 
-- Implement ICO - white paper through implementation and ongoing maintenance of cryptocurrency on blockchain network.
+- Implement ICO - white paper through implementation and ongoing maintenance of cryptocurrency on blockchain network. w/ SOP for clients, articles for websites, lectures
 
-- Create Coin Roadmap
+- Create Coin Roadmap w/ SOP for clients, articles for websites, lectures
 
-- Implement ERC-20 Ethereum based token
+- Implement ERC-20 Ethereum based token w/ SOP for clients, articles for websites, lectures
 
-- Create wallet roadmaps
+- Create wallet roadmaps w/ SOP for clients, articles for websites, lectures
 
-- Implement wallet for coin
+- Implement wallet for coin w/ SOP for clients, articles for websites, lectures
 
-- Implement wallet for ERC-20 Ethereum based token
+- Implement wallet for ERC-20 Ethereum based token w/ SOP for clients, articles for websites, lectures
 
 ## *** Sales
 
-- Develop Sales Strategy - How do we monetize this?
+- Develop Sales Strategy - How do we monetize this? w/ SOP for clients, articles for websites, lectures
 
 - Research presentation pricing models
 
@@ -108,11 +110,9 @@ Xerxesblockchain.io
 
 ## *** Legal Counsel
 
-- Create Tax Documentation for investors
-SOP for clients, articles for websites, lectures
+- Create Tax Documentation for investors w/ SOP for clients, articles for websites, lectures
 
-- Create Business Documentation for compliance and liability for other orgs, business 
-SOP for clients, articles for websites, lectures
+- Create Business Documentation for compliance and liability for other orgs, business w/ SOP for clients, articles for websites, lectures
 
 - WordPress website and github projects - create copyright language
 
@@ -120,11 +120,9 @@ SOP for clients, articles for websites, lectures
 
 - Develop talks for speaking engagements
 
-- Study how to get PageRank up on Google
-SOP for clients, articles for websites, lectures
+- Study how to get PageRank up on Google w/ SOP for clients, articles for websites, lectures
 
-- Study how to build twitter and facebook followers
-SOP for clients, articles for websites, lectures
+- Study how to build twitter and facebook followers w/ SOP for clients, articles for websites, lectures
 
 - Develop Facebook Presence
 
