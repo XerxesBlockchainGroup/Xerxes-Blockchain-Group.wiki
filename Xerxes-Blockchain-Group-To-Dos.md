@@ -11,17 +11,7 @@ https://www.fintechportfolio.com/
 - Sign-up for github, join github project, learn how to use github
 https://github.com/XerxesBlockchainGroup/Xerxes-Blockchain-Group
 
-- Determine Xerxes Blockchain Strategy
---RACI
---Group Governance - Policies, Procedures, SOP documentation
---Compensation Framework
---Partnership Program
---On-boarding Program
---Recruitment Program
---Meeting Structure and Interaction Framework and Guidelines 
-
-
-- Develop Xerxes Blockchain Roadmap
+- Develop Xerxes Blockchain Roa
 
 - Think about ways to gain exposure
 
@@ -92,19 +82,33 @@ Xerxesblockchain.io
 
 *** Strategy / Program Management
 
-- Develop program frameworks - resource needs, roadmaps, etc...
+- Attend entrepreneur user groups
+
+- Determine Xerxes Blockchain Strategy
+
+- RACI
+
+- Group Governance - Policies, Procedures, SOP documentation
+
+- Compensation Framework
+
+- Partnership Program
+
+- On-boarding Program
+
+- Recruitment Program
+
+- Meeting Structure and Interaction Framework and Guidelines 
 
 - Research presentations opportunities - what's hot, what's needed
-
-- Learn how to use github
-
-- Take ownership or organization and creating githib governance
 
 *** Legal Counsel
 
 - Create Tax Documentation for investors
+SOP for clients, articles for websites, lectures
 
-- Create Business Documentation for compliance and liability
+- Create Business Documentation for compliance and liability for other orgs, business 
+SOP for clients, articles for websites, lectures
 
 - WordPress website and github projects - create copyright language
 
@@ -112,7 +116,11 @@ Xerxesblockchain.io
 
 - Develop talks for speaking engagements
 
+- Study how to get PageRank up on Google
+SOP for clients, articles for websites, lectures
+
 - Study how to build twitter and facebook followers
+SOP for clients, articles for websites, lectures
 
 - Develop Facebook Presence
 
