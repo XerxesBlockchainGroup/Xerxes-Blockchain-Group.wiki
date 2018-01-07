@@ -21,6 +21,16 @@ https://github.com/XerxesBlockchainGroup/Xerxes-Blockchain-Group
 https://www.pandadoc.com/speaking-engagement-proposal-template/
 https://oratium.com/how-to-write-a-conference-speaking-or-session-proposal-that-gets-chosen-every-time/
 
+*** Investment 
+
+- Develop coin eval process
+
+- Develop ICO eval process 
+
+- Creat group walletz
+
+- Develop investment products
+
 *** Website Development
 
 - Add domains
@@ -41,6 +51,12 @@ Xerxesblockchain.io
 - WordPress - add copyright language
 
 *** Blockchain Technology Development
+
+- Create mining app instructional articles and/or videos
+
+- Create wallet app install and how to articles and/or videos
+
+- Create hardware wallet install and how to articles and/or videos 
 
 - Create Coin Roadmap
 
