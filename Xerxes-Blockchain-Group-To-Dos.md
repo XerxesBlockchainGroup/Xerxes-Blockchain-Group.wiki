@@ -1,6 +1,6 @@
-Xerxes Blockchain Group To Dos:
+# Xerxes Blockchain Group To Dos:
 
-*** Everyone
+## *** Everyone
 
 - Find other groups doing similar things to aspire to -> leverage from -> partner with
 https://lion.network/
@@ -19,7 +19,7 @@ https://github.com/XerxesBlockchainGroup/Xerxes-Blockchain-Group
 https://www.pandadoc.com/speaking-engagement-proposal-template/
 https://oratium.com/how-to-write-a-conference-speaking-or-session-proposal-that-gets-chosen-every-time/
 
-*** Investment 
+## *** Investment 
 
 - Recruit investment talent / partnerships
 
@@ -31,7 +31,7 @@ https://oratium.com/how-to-write-a-conference-speaking-or-session-proposal-that-
 
 - Develop investment products
 
-*** Website Development
+## *** Website Development
 
 - Add domains
 Xerxesblockchain.com
@@ -52,7 +52,7 @@ Xerxesblockchain.io
 
 - update every educational article 
 
-*** Blockchain Technology Development
+## *** Blockchain Technology Development
 
 - Create mining app instructional articles and/or videos
 
@@ -74,7 +74,7 @@ Xerxesblockchain.io
 
 - Implement wallet for ERC-20 Ethereum based token
 
-*** Sales
+## *** Sales
 
 - Develop Sales Strategy - How do we monetize this?
 
@@ -82,7 +82,7 @@ Xerxesblockchain.io
 
 - Develop relationships with people or groups that can partner with us in investment and SMEs to create presentations we sell
 
-*** Strategy / Program Management
+## *** Strategy / Program Management
 
 - Attend entrepreneur user groups
 
@@ -106,7 +106,7 @@ Xerxesblockchain.io
 
 - Research presentations opportunities - what's hot, what's needed
 
-*** Legal Counsel
+## *** Legal Counsel
 
 - Create Tax Documentation for investors
 SOP for clients, articles for websites, lectures
@@ -116,7 +116,7 @@ SOP for clients, articles for websites, lectures
 
 - WordPress website and github projects - create copyright language
 
-*** Marketing and Brand Management
+## *** Marketing and Brand Management
 
 - Develop talks for speaking engagements
 
