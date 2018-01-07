@@ -1,1 +1,1 @@
-Xerxes Blockchain Group
+Please ask the Xerxes Blockchain Group for permission before utilizing any information beyond individual curiousity.
