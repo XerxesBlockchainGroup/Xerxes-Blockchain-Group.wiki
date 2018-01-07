@@ -27,7 +27,7 @@ https://oratium.com/how-to-write-a-conference-speaking-or-session-proposal-that-
 
 - Develop ICO eval process 
 
-- Creat group walletz
+- Creat XBG wallets
 
 - Develop investment products
 
@@ -87,6 +87,8 @@ Xerxesblockchain.io
 - Attend entrepreneur user groups
 
 - Determine Xerxes Blockchain Strategy
+
+- Treasury
 
 - RACI
 
