@@ -23,6 +23,8 @@ https://oratium.com/how-to-write-a-conference-speaking-or-session-proposal-that-
 
 *** Investment 
 
+- Recruit investment talent / partnerships
+
 - Develop coin eval process
 
 - Develop ICO eval process 
