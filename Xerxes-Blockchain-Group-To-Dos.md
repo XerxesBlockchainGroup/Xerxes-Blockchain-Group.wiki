@@ -12,8 +12,15 @@ https://www.fintechportfolio.com/
 https://github.com/XerxesBlockchainGroup/Xerxes-Blockchain-Group
 
 - Determine Xerxes Blockchain Strategy
+*RACI
+*Compensation Framework
+*Partnership Program
+*On-boarding Program
+*Recruitment Program
+*Meeting Structure and Interaction Framework and Guidelines 
 
-- Determine Xerxes Blockchain Roadmap
+
+- Develop Xerxes Blockchain Roadmap
 
 - Think about ways to gain exposure
 
