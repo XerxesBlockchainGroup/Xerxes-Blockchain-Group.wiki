@@ -11,3 +11,8 @@ https://github.com/XerxesBlockchainGroup/Xerxes-Blockchain-Group/wiki/Team-Membe
 
 Check the to do WIKI often to check for added to dos and add status updates. 
 https://github.com/XerxesBlockchainGroup/Xerxes-Blockchain-Group/wiki/Xerxes-Blockchain-Group-To-Dos
+
+## Xerxes Blockchain Group Projects
+
+Current XBG projects.
+https://github.com/XerxesBlockchainGroup/Xerxes-Blockchain-Group/wiki/Xerxes-Blockchain-Group-Projects
