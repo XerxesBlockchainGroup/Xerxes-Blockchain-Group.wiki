@@ -1,5 +1,3 @@
-# Xerxes Blockchain Group To Dos:
-
 ## *** Everyone
 
 - Find other groups doing similar things to aspire to -> leverage from -> partner with
