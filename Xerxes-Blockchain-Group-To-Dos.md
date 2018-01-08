@@ -17,6 +17,8 @@ https://github.com/XerxesBlockchainGroup/Xerxes-Blockchain-Group
 https://www.pandadoc.com/speaking-engagement-proposal-template/
 https://oratium.com/how-to-write-a-conference-speaking-or-session-proposal-that-gets-chosen-every-time/
 
+- Everythin we do can be turned into an educational article.  Take notes and prepared to write a process document to add to website and/or create a lecture for speaking engagements around the topic -  SOP for clients, articles for websites, lectures
+
 ## *** Investment 
 
 - Recruit investment talent / partnerships
@@ -52,7 +54,7 @@ Xerxesblockchain.io
 
 ## *** Blockchain Technology Development
 
-- Always do work considering how to create.w/ SOP for clients, articles for websites, lectures
+- Always do work considering how to create.
 
 - Create mining app instructional articles and/or videos
 
@@ -62,21 +64,21 @@ Xerxesblockchain.io
 
 - Create Coin Roadmap w/ SOP for clients, art
 
-- Implement ICO - white paper through implementation and ongoing maintenance of cryptocurrency on blockchain network. w/ SOP for clients, articles for websites, lectures
+- Implement ICO - white paper through implementation and ongoing maintenance of cryptocurrency on blockchain network. 
 
-- Create Coin Roadmap w/ SOP for clients, articles for websites, lectures
+- Create Coin Roadmap
 
-- Implement ERC-20 Ethereum based token w/ SOP for clients, articles for websites, lectures
+- Implement ERC-20 Ethereum based token 
 
-- Create wallet roadmaps w/ SOP for clients, articles for websites, lectures
+- Create wallet roadmaps 
 
-- Implement wallet for coin w/ SOP for clients, articles for websites, lectures
+- Implement wallet for coin 
 
-- Implement wallet for ERC-20 Ethereum based token w/ SOP for clients, articles for websites, lectures
+- Implement wallet for ERC-20 Ethereum based token
 
 ## *** Sales
 
-- Develop Sales Strategy - How do we monetize this? w/ SOP for clients, articles for websites, lectures
+- Develop Sales Strategy - How do we monetize this?
 
 - Research presentation pricing models
 
@@ -108,19 +110,20 @@ Xerxesblockchain.io
 
 ## *** Legal Counsel
 
-- Create Tax Documentation for investors w/ SOP for clients, articles for websites, lectures
+- Create Tax Documentation for investors
 
-- Create Business Documentation for compliance and liability for other orgs, business w/ SOP for clients, articles for websites, lectures
+- Create Business Documentation for compliance and liability for other orgs, business 
 
-- WordPress website and github projects - create copyright language
+- WordPress website and github projects - create license and copyright language
+https://help.github.com/articles/adding-a-license-to-a-repository/
 
 ## *** Marketing and Brand Management
 
 - Develop talks for speaking engagements
 
-- Study how to get PageRank up on Google w/ SOP for clients, articles for websites, lectures
+- Study how to get PageRank up on Google
 
-- Study how to build twitter and facebook followers w/ SOP for clients, articles for websites, lectures
+- Study how to build twitter and facebook followers
 
 - Develop Facebook Presence
 
