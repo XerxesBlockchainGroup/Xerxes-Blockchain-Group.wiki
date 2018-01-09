@@ -84,6 +84,9 @@ Xerxesblockchain.io
 
 - Develop relationships with people or groups that can partner with us in investment and SMEs to create presentations we sell
 
+- Research how to monetize the website
+https://en.support.wordpress.com/monetize-your-site/
+
 ## *** Strategy / Program Management
 
 - Attend entrepreneur user groups
