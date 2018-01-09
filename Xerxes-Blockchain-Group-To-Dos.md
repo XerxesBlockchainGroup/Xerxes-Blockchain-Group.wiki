@@ -46,11 +46,18 @@ Xerxesblockchain.io
 
 - Wordpress - upgrade to premium Wordpress
 
-- Wordpress- add last updated to all pages
+- Wordpress - add last updated to all pages
 
-- WordPress - add copyright language
+- WordPress - add copyright / usage language
 
-- update every educational article 
+- Wordpress - add / replace with all free pictures
+
+- Wordpress - update every educational article 
+
+- Wordpress - Add physical location to contact page and create PO box
+
+- Wordpress - Increase traffic
+https://en.support.wordpress.com/increase-your-site-traffic/
 
 ## *** Blockchain Technology Development
 
@@ -95,6 +102,8 @@ https://en.support.wordpress.com/monetize-your-site/
 
 - Treasury
 
+- Create physical location - PO BOX free
+
 - RACI
 
 - Group Governance - Policies, Procedures, SOP documentation
@@ -125,6 +134,9 @@ https://help.github.com/articles/adding-a-license-to-a-repository/
 - Develop talks for speaking engagements
 
 - Study how to get PageRank up on Google
+
+- Increase traffic to website
+https://en.support.wordpress.com/increase-your-site-traffic/
 
 - Study how to build twitter and facebook followers
 
