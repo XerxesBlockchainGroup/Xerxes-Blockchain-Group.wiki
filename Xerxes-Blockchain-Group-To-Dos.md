@@ -11,6 +11,8 @@ https://github.com/XerxesBlockchainGroup/Xerxes-Blockchain-Group
 
 - Sign-up for WordPress, accept admin access invite
 
+- Read education links, update at least three pages (grammar or information)
+
 - Add ideas / needs to To Do WIKI and/or create projects and/or update projects
 
 - Think about ways to gain exposure
