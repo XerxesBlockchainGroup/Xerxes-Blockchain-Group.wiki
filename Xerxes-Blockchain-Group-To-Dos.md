@@ -136,3 +136,5 @@ https://en.support.wordpress.com/increase-your-site-traffic/
 - Develop Facebook Presence
 
 - Develop Twitter Presence
+
+- Create blockchain and cryptocurrency pictures foor website and publication on Pixabay - will be everywhere immediately
