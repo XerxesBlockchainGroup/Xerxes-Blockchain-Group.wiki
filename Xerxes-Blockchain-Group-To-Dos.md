@@ -47,6 +47,8 @@ Xerxesblockchain.io
 
 - Wordpress - sales banner
 
+- WordPress - add cryptocurrency knowledge survey 
+
 - Wordpress - add last updated to all pages
 
 - WordPress - add copyright / usage language
