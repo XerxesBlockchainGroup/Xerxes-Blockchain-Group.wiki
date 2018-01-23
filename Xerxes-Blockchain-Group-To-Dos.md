@@ -9,6 +9,8 @@ https://www.fintechportfolio.com/
 - Sign-up for github, join github project, learn how to use github
 https://github.com/XerxesBlockchainGroup/Xerxes-Blockchain-Group
 
+- Sign-up for WordPress, accept admin access invite
+
 - Add ideas / needs to To Do WIKI and/or create projects and/or update projects
 
 - Think about ways to gain exposure
