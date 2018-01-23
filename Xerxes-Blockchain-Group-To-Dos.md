@@ -137,4 +137,4 @@ https://en.support.wordpress.com/increase-your-site-traffic/
 
 - Develop Twitter Presence
 
-- Create blockchain and cryptocurrency pictures foor website and publication on Pixabay - will be everywhere immediately
+- Create blockchain and cryptocurrency pictures for website and publication on Pixabay - will be everywhere immediately
